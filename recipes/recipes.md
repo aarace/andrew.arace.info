@@ -21,4 +21,5 @@ permalink: /recipes/
 
 ### Desserts
 - [Sea Salt Vanilla Bean Caramels](/recipes/caramels.html)
+- [Mom's Italian Cookies](/recipes/italian-cookies.html)
 
